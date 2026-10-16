@@ -39,10 +39,10 @@ form.addEventListener("submit", (event) => {
     `Treatment: ${treatment}`,
     `Note: ${note || "None"}`,
     "",
-    "Sent from the RTC X Roads static page."
+    "Sent from the Anu Dental website."
   ].join("\n");
 
-  const mailto = `mailto:info@anusdental.com?subject=${encodeURIComponent("Appointment request — RTC X Roads")}&body=${encodeURIComponent(body)}`;
-  status.textContent = "Your email app should open with this request. Send it from there, or call 075699 99199.";
+  const mailto = `mailto:anudentalcare@gmail.com?subject=${encodeURIComponent("Appointment request — Anu Dental, RTC X Roads")}&body=${encodeURIComponent(body)}`;
+  status.textContent = "Your email app should open with this request. Send it from there, or call +91 90009 71111.";
   window.location.href = mailto;
 });
