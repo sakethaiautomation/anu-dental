@@ -39,10 +39,10 @@ form.addEventListener("submit", (event) => {
     `Treatment: ${treatment}`,
     `Note: ${note || "None"}`,
     "",
-    "Sent from the Anu Dental website."
+    "Sent from the Anu Dental Care website."
   ].join("\n");
 
-  const mailto = `mailto:anudentalcare@gmail.com?subject=${encodeURIComponent("Appointment request — Anu Dental, RTC X Roads")}&body=${encodeURIComponent(body)}`;
+  const mailto = `mailto:anudentalcare@gmail.com?subject=${encodeURIComponent("Appointment request — Anu Dental Care, RTC X Roads")}&body=${encodeURIComponent(body)}`;
   status.textContent = "Your email app should open with this request. Send it from there, or call +91 90009 71111.";
   window.location.href = mailto;
 });
